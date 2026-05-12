@@ -5,7 +5,16 @@ import pandas as pd
 import plotly.graph_objects as go
 from plotly.subplots import make_subplots
 import ta
-from config import APP_TITLE, APP_TAGLINE, DEFAULT_TICKERS
+# Configuration (Inlined to avoid ModuleNotFoundError on deployment)
+APP_TITLE = "Stock Market Analytics"
+APP_TAGLINE = "Your gateway to financial insights"
+THEME_COLORS = {
+    "primary": "#00FFAA",
+    "background": "#0E1117",
+    "secondary_background": "#262730",
+    "text": "#FAFAFA"
+}
+DEFAULT_TICKERS = ["AAPL", "MSFT", "GOOGL", "AMZN", "TSLA"]
 
 # Configure page
 st.set_page_config(page_title=APP_TITLE, layout="wide")
